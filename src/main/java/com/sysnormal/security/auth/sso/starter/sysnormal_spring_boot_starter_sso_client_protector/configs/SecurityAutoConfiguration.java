@@ -132,7 +132,7 @@ public class SecurityAutoConfiguration {
             result = http.build();
             logger.debug("no errors on  {}.{}", this.getClass().getSimpleName(), "ssoFilterChain");
         } catch (Exception e) {
-            e.printStackTrace();
+            logger.error("ssoFilterChain: {}", e.getMessage(), e);
         }
         logger.debug("END {}.{}", this.getClass().getSimpleName(), "ssoFilterChain");
         return result;
